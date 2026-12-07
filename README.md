@@ -11,9 +11,7 @@ Can modern deep networks tell which civilization a historical artifact comes fro
 - [Repository layout](#repository-layout)
 - [How to run](#how-to-run)
 - [Pipeline](#pipeline)
-- [Data source, licence and citation](#data-source-licence-and-citation)
-- [Known limitations](#known-limitations)
-- [Authors and acknowledgments](#authors-and-acknowledgments)
+- [Data source](#data-source-licence-and-citation)
 
 ## Task and classes
 
@@ -86,7 +84,7 @@ Main libraries: `pandas`, `requests`, `tqdm`, `Pillow`, `scikit-learn`, `matplot
 
 Split sizes: 5,314 train, 1,142 validation, 1,140 test.
 
-## Data source, licence and citation
+## Data source
 
 Data: The Metropolitan Museum of Art, [Open Access collection](https://www.metmuseum.org/about-the-met/policies-and-documents/open-access). Public-domain object images and the metadata CSV are released under **CC0**. Accessed [22-11-2026].
 
