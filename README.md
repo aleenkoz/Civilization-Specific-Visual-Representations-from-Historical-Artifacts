@@ -11,7 +11,7 @@ Can modern deep networks tell which civilization a historical artifact comes fro
 - [Repository layout](#repository-layout)
 - [How to run](#how-to-run)
 - [Pipeline](#pipeline)
-- [Data source](#data-source-licence-and-citation)
+- [Data source](#data-source)
 
 ## Task and classes
 
